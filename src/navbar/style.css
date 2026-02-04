@@ -1,0 +1,23 @@
+.navbar {
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  width: 100vw;
+  height: 50px;
+  background-color: black;
+}
+
+.navbutton {
+  color: white;
+  margin-right: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbutton:hover {
+  color: gray;
+}
