@@ -1,17 +1,14 @@
 .navbar {
   padding: 10px 20px;
-  position: fixed;
-  top: 0;
-  left: 0;
   display: flex;
   align-items: center;
   width: 100vw;
   height: 50px;
-  background-color: black;
+  background-color: rgb(26, 26, 26);
 }
 
 .navbutton {
-  color: white;
+  color: rgb(199, 199, 199);
   margin-right: 20px;
   cursor: pointer;
   font-size: 16px;
@@ -19,5 +16,5 @@
 }
 
 .navbutton:hover {
-  color: gray;
+  color: white;
 }
