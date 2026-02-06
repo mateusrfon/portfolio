@@ -16,5 +16,9 @@
 }
 
 .navbutton:hover {
+  color: rgb(227, 227, 227);
+}
+
+a.active {
   color: white;
 }

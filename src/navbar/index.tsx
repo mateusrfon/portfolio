@@ -4,16 +4,36 @@ import { NavLink } from "react-router";
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <NavLink className="navbutton" to="/">
+      <NavLink
+        className={({ isActive }) =>
+          isActive ? "navbutton active" : "navbutton"
+        }
+        to="/"
+      >
         Home
       </NavLink>
-      <NavLink className="navbutton" to="/about">
+      <NavLink
+        className={({ isActive }) =>
+          isActive ? "navbutton active" : "navbutton"
+        }
+        to="/about"
+      >
         About
       </NavLink>
-      <NavLink className="navbutton" to="/contact">
+      <NavLink
+        className={({ isActive }) =>
+          isActive ? "navbutton active" : "navbutton"
+        }
+        to="/contact"
+      >
         Contact
       </NavLink>
-      <NavLink className="navbutton" to="/error">
+      <NavLink
+        className={({ isActive }) =>
+          isActive ? "navbutton active" : "navbutton"
+        }
+        to="/error"
+      >
         Error
       </NavLink>
     </nav>
