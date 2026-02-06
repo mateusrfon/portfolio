@@ -4,7 +4,7 @@ import "./index.css";
 import HomePage from "./pages/Home.tsx";
 import { createBrowserRouter, Outlet, RouterProvider } from "react-router";
 import AboutPage from "./pages/About.tsx";
-import AppLayout from "./app.tsx";
+import AppLayout from "./AppLayout.tsx";
 import ContactPage from "./pages/Contact.tsx";
 import ErrorPage from "./pages/Error.tsx";
 

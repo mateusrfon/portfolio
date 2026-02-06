@@ -9,7 +9,7 @@ export default function AppLayout({ children }: AppLayoutProps) {
   return (
     <>
       <Navbar />
-      <div className="app">{children}</div>
+      <div className="container">{children}</div>
     </>
   );
 }
