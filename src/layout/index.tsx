@@ -1,5 +1,5 @@
-import Navbar from "./navbar";
-import "./index.css";
+import Navbar from "../navbar";
+import "./styles.css";
 
 type AppLayoutProps = {
   children: React.ReactNode;
