@@ -1,4 +1,4 @@
-.base {
+.container {
   max-width: 900px;
   margin: 0 auto;
   padding: 6rem 1.5rem;
@@ -7,33 +7,42 @@
   gap: 1.5rem;
 }
 
-.base-title {
+.title {
   font-size: 1.5rem;
   font-weight: 600;
   line-height: 1.2;
 }
 
-.base-description {
+.description {
   font-size: 1.05rem;
   line-height: 1.6;
   color: #d4d4d4;
 }
 
-.base-addons {
+.addons {
   font-size: 0.95rem;
   color: #cfcfcf;
 }
 
+h2.addons {
+  font-size: 1.05rem;
+}
+
+h3.addons {
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
 @media (max-width: 768px) {
-  .base {
+  .container {
     padding: 4rem 1.2rem;
   }
 
-  .base-title {
+  .title {
     font-size: 1.3rem;
   }
 
-  .base-description {
+  .description {
     font-size: 1rem;
   }
 }

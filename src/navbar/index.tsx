@@ -1,12 +1,12 @@
-import "./style.css";
+import styles from "./styles.module.css";
 import { NavLink } from "react-router";
 
 export default function Navbar() {
   return (
-    <nav className="navbar">
+    <nav className={styles.navbar}>
       <NavLink
         className={({ isActive }) =>
-          isActive ? "navbutton active" : "navbutton"
+          isActive ? `${styles.navbutton} ${styles.active}` : styles.navbutton
         }
         to="/"
       >
@@ -14,7 +14,7 @@ export default function Navbar() {
       </NavLink>
       <NavLink
         className={({ isActive }) =>
-          isActive ? "navbutton active" : "navbutton"
+          isActive ? `${styles.navbutton} ${styles.active}` : styles.navbutton
         }
         to="/about"
       >
@@ -22,7 +22,7 @@ export default function Navbar() {
       </NavLink>
       <NavLink
         className={({ isActive }) =>
-          isActive ? "navbutton active" : "navbutton"
+          isActive ? `${styles.navbutton} ${styles.active}` : styles.navbutton
         }
         to="/contact"
       >
@@ -30,7 +30,7 @@ export default function Navbar() {
       </NavLink>
       <NavLink
         className={({ isActive }) =>
-          isActive ? "navbutton active" : "navbutton"
+          isActive ? `${styles.navbutton} ${styles.active}` : styles.navbutton
         }
         to="/error"
       >
