@@ -1,0 +1,39 @@
+.base {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 6rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.base-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.base-description {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #d4d4d4;
+}
+
+.base-addons {
+  font-size: 0.95rem;
+  color: #cfcfcf;
+}
+
+@media (max-width: 768px) {
+  .base {
+    padding: 4rem 1.2rem;
+  }
+
+  .base-title {
+    font-size: 1.3rem;
+  }
+
+  .base-description {
+    font-size: 1rem;
+  }
+}
