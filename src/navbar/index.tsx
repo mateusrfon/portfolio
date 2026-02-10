@@ -28,14 +28,6 @@ export default function Navbar() {
       >
         Contact
       </NavLink>
-      <NavLink
-        className={({ isActive }) =>
-          isActive ? `${styles.navbutton} ${styles.active}` : styles.navbutton
-        }
-        to="/error"
-      >
-        Error
-      </NavLink>
     </nav>
   );
 }
