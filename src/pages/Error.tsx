@@ -1,4 +1,5 @@
 import { isRouteErrorResponse, useRouteError } from "react-router";
+import styles from "./styles.module.css";
 
 export default function ErrorPage() {
   const error = useRouteError() as { status: number };
@@ -23,8 +24,8 @@ export default function ErrorPage() {
   }
 
   return (
-    <>
+    <section className={styles.container}>
       <h1>{message}</h1>
-    </>
+    </section>
   );
 }
